@@ -1,0 +1,1 @@
+# In this page you can find out general procedure on setting up the code, and plugin. 
